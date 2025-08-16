@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malparido de mi corazón 💜</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <audio id="music" autoplay>
+        <source src="Bye Bye Bye NSYNC.mp3" type="audio/mpeg">
+    
+    </audio>
+
+    <h1>¡Feliz Cumpleaños! 🎉</h1>
+    <p class="dedicatoria">
+        Hoy es un día especial, y quiero recordarte lo increíble que eres. 
+        En mi corazon de pollito siempre vas a ser 
+        importante, a pesar de nuestras multiples diferencias, y nuestras multiples peleas.
+        Te amo y te quiero como desde el primer momento. Aunque a veces demuestre lo contrario, 
+        siempre podrás contar incondicionalmente conmigo, yo te sigo viendo de la 
+        misma manera. 
+        Gracias por todos los momentos que hemos compartido y por los que 
+        vendrán si Dios lo permite (debes reconocer q he sido una de tus buenas amigas 😛). Fiel creyente de que eres merecedor de muchas 
+        cosas buenas, deseo que en esta nueva etapa de tu vida, te puedas formar 
+        como una persona integra, humana y profesional.
+        Recuerda que cada esfuerzo y sacrificio, nunca serán en vano.  
+        Te odio malparido. 💐
+        
+    </p>
+
+    <div class="botones">
+        <button onclick="mostrarPersonaje('deadpool')">Deadpool</button>
+        <button onclick="mostrarPersonaje('spiderman')">Spiderman</button>
+        <button onclick="mostrarPersonaje('onepiece')">One Piece</button>
+    </div>
+
+    <div id="contenedor-personaje"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+<audio id="bg-music" autoplay loop>
+  <source src="Bye Bye Bye NSYNC.mp3" type="audio/mpeg">
+  Tu navegador no soporta audio HTML5.
+    </audio>
+
+    <script>
+  window.addEventListener('click', function () {
+    const music = document.getElementById("bg-music");
+    if (music.paused) {
+      music.play();
+    }
+  });
+    </script>
+
+</html>

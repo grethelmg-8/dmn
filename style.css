@@ -1,0 +1,123 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(to bottom right, #001f3f, #ff0000);
+    font-family: 'Dancing Script', cursive; /* aquí cambia la fuente */
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    color: #d60000;
+}
+
+.dedicatoria {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.botones button {
+    margin: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    background-color: #ddca1a;
+    color: rgb(7, 7, 7);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.botones button:hover {
+    background-color: #555;
+}
+
+#contenedor-personaje {
+    margin-top: 30px;
+    min-height: 300px;
+}
+
+.personaje {
+    max-width: 300px;
+    animation: aparecer 1s ease-in-out;
+}
+
+.texto-personaje {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(to bottom right, #001f3f, #ff0000); /* mismo fondo que click.html */
+    font-family: 'Dancing Script', cursive;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+h1, p {
+    text-align: center;
+}
+
+button {
+    background-color: gold;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.3s;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+img {
+    width: 95vw;          /* ahora casi todo el ancho */
+    max-width: 1400px;    /* más grande en pantallas grandes */
+    height: auto;
+    border-radius: 25px;
+    box-shadow: 0 0 80px white; /* más brillo */
+    display: block;
+    margin: 40px auto;
+    transition: transform 0.4s ease;
+}
+
+img:hover {
+    transform: scale(1.08);
+}
+
+.contenedor-texto {
+    max-width: 500px;   /* ancho máximo del bloque */
+    margin: 0 auto;     /* lo centra horizontalmente */
+    text-align: center; /* mantiene todo el texto centrado */
+    padding: 20px;      /* un poco de espacio interno */
+}
